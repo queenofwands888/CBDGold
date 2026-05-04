@@ -4,7 +4,7 @@
 	"name": "CBD Gold Vite React DevContainer",
 	"image": "mcr.microsoft.com/devcontainers/typescript-node:20",
 	"features": {
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"version": "20"
 		}
 	},
